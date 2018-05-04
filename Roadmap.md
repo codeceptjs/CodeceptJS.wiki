@@ -2,7 +2,7 @@
 
 * Multi session testing
 * Locators API
-* Parallel execution with chunks
+* Parallel execution with chunks https://github.com/Codeception/CodeceptJS/pull/993
 
 # 2.0
 
