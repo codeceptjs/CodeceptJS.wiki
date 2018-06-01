@@ -7,6 +7,11 @@
 
 # 1.3
 
+* MetaSteps https://github.com/Codeception/CodeceptJS/pull/1094
+* Gherkin / Cucumber support
+
+# 1.4
+
 * Allure (and ReportPortal) integration
 
 # 2.0
