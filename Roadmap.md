@@ -1,4 +1,4 @@
-# 1.2
+# ~1.2~
 
 * Multi session testing https://github.com/Codeception/CodeceptJS/pull/1049
 * Locators API
