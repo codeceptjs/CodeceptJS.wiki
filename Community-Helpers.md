@@ -1,4 +1,5 @@
-Here is the list of helpers created by our community:
+Here is the list of helpers created by our community.
+Please **add your own** by editing this page.
 
 ## Email Checking
 
