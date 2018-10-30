@@ -10,6 +10,7 @@ Please **add your own** by editing this page.
 
 * [codeceptjs-httpmock](https://github.com/testphony/codeceptjs-httpMock) -  a helper which wraps mockttp library to manage http mock in tests.
 * [codeceptjs-http](https://github.com/testphony/codeceptjs-http) - a helper which wraps then-request library to process HTTP requests. It's alternative helper that provides more flexible request management.
+* [codeceptjs-axios](https://www.npmjs.com/package/codeceptjs-axios) - a helper which wraps axios library to perform REST request.
 ## Frameworks Integration
 
 ## Framework Integrations
