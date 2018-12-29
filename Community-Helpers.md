@@ -15,7 +15,7 @@ Please **add your own** by editing this page.
 ## Cloud Providers
 
 ## Integrations
-* [codeceptjs-testrail](https://github.com/PeterNgTr/codeceptjs-testrail) - a plugin to integrate with Testrail[https://www.gurock.com/testrail]
+* [codeceptjs-testrail](https://github.com/PeterNgTr/codeceptjs-testrail) - a plugin to integrate with [Testrail](https://www.gurock.com/testrail)
 
 ## Reporters
 
