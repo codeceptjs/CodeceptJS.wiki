@@ -13,9 +13,13 @@ Please **add your own** by editing this page.
 * [codeceptjs-axios](https://www.npmjs.com/package/codeceptjs-axios) - a helper which wraps axios library to perform REST request.
 
 ## Cloud Providers
+* [codeceptjs-saucehelper](https://github.com/puneet0191/codeceptjs-saucehelper/) - a helper which updates `Tes Names` & `Test Results` on Saucelabs 
 
 ## Integrations
 * [codeceptjs-testrail](https://github.com/PeterNgTr/codeceptjs-testrail) - a plugin to integrate with [Testrail](https://www.gurock.com/testrail)
+
+## Visual-Testing
+* [codeceptjs-resemblehelper](https://github.com/puneet0191/codeceptjs-resemblehelper) - a helper which helps with visual testing using resemble.js. 
 
 ## Reporters
 
