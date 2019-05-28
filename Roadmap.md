@@ -9,6 +9,6 @@ To make those features implemented, consider [sponsoring CodeceptJS](https://git
 * TestCafe or Cypress integration
 * Parallel execution via workers (improves CPU consumation, reporting)
 * Mock Request/Response in Puppeteer helper via [PollyJS](https://github.com/Netflix/pollyjs).
-* Update BDD/Gherkin support to version 6
+* Update BDD/Gherkin support to Gherkin version 6 specification
   * [See Version 6.0.13](https://github.com/cucumber/cucumber/blob/master/gherkin/CHANGELOG.md#6013---2018-09-25)
 
