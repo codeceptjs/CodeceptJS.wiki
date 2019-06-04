@@ -1,10 +1,10 @@
-### Book: Practical End 2 End Testing with CodeceptJS
+### Practical End 2 End Testing with CodeceptJS
 
-A "hands on" approach on modern test automation for the web by **Paul Vincent Beigang**
+A book by **Paul Vincent Beigang**
 
 [![](https://user-images.githubusercontent.com/220264/58870454-e2e8ce80-86c8-11e9-868e-7deefdde47ce.png)](https://leanpub.com/codeceptjs/)
 
-Contents:
+#### Contents:
 
 1. Preparation for End 2 End Testing with CodeceptJS
 1. Setup CodeceptJS with WebdriverIO
