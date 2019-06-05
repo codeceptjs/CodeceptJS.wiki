@@ -1,4 +1,4 @@
-### Practical End 2 End Testing with CodeceptJS
+### [Practical End 2 End Testing with CodeceptJS](https://leanpub.com/codeceptjs/)
 
 A book by **Paul Vincent Beigang**
 
