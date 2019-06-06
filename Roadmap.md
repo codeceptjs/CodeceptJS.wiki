@@ -7,6 +7,7 @@ To make those features implemented, consider [sponsoring CodeceptJS](https://git
   * Start a single browser session while writing tests
   * UI for selecting and executing tests
 * TestCafe or Cypress integration
+* Wix [Detox](https://github.com/wix/Detox) integration for React Native and mobile testing 
 * Parallel execution via workers (improves CPU consumation, reporting)
 * Mock Request/Response in Puppeteer helper via [PollyJS](https://github.com/Netflix/pollyjs).
 * Update BDD/Gherkin support to Gherkin version 6 specification
