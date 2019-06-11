@@ -33,12 +33,14 @@ This repository contains complete E2E framework for CodeceptJS with Cucumber and
 
 * CodecepJS-Cucumber E2E Framework
 * Saucelabs Integration
-* Run Cross Browser tests in Parallel on SauceLabs with a simple command `--profile sauce:chrome,ie`
+* Run Cross Browser tests in Parallel on SauceLabs
+* Run tests on `chrome:headless`
 * Page Objects
-* Uses wdio service (selenium-standalone, sauce)
+* `Should.js` Assertion Library
+* Uses `wdio` service (selenium-standalone, sauce)
 * Allure HTML Reports
 * Uses shared Master configuration
-* Sample example and feature files to test GitHub Features
+* Sample example and feature files of GitHub Features
 
 ## [Amazon Tests v2](https://gitlab.com/thanhnguyendh/codeceptjs-wdio-services)
 
