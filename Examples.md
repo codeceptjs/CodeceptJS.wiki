@@ -33,7 +33,7 @@ This repository contains complete E2E framework for CodeceptJS with Cucumber and
 
 * CodecepJS-Cucumber E2E Framework
 * Saucelabs Integration
-* Run Cross Browser tests in Parallel on SauceLabs
+* Run Cross Browser tests in Parallel on SauceLabs with a simple command
 * Run tests on `chrome:headless`
 * Page Objects
 * `Should.js` Assertion Library
