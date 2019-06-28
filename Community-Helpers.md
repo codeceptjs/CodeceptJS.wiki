@@ -28,7 +28,7 @@ Please **add your own** by editing this page.
 * [codeceptjs-rphelper](https://www.npmjs.com/package/codeceptjs-rphelper) is a CodeceptJS helper which can publish tests results on ReportPortal after execution.
 
 ## Page Object Code Generator
-* [codeceptjs-CodeGenerator] (https://www.npmjs.com/package/atheliumjs) is a CodeceptJS custom wrapper which can create page class with action methods from the page object file(JSON). Create a project setup.
+* [codeceptjs-CodeGenerator](https://www.npmjs.com/package/atheliumjs) is a CodeceptJS custom wrapper which can create page class with action methods from the page object file(JSON). Create a project setup.
 (https://github.com/senthillkumar/CodeCeptJS-PageObject).
 ## Other
 
