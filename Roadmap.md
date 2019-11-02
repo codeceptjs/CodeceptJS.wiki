@@ -1,13 +1,4 @@
-## 2.4
-
-* Introduce `@codecept-js/configure` by default, to easily toggle headless mode
-* Enable `retryFailedStep` plugin for new setups.
-
-## 3.0
-
-* Prepare meta-package or installer to install codeceptjs+codecept-ui
-* Use `[` char to detect CSS locator. Current chars for CSS locators: `.` and `#`
-* Drop support for NodeJS < 11.7 (so we could use workers)
+[Upcoming releases](https://github.com/Codeception/CodeceptJS/projects)
 
 ## Backlog
 
