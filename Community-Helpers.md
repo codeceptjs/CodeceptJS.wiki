@@ -34,3 +34,4 @@ Please **add your own** by editing this page.
 
 ## Other
 
+* [eslint-plugin-codeceptjs](https://www.npmjs.com/package/eslint-plugin-codeceptjs) Eslint rules for CodeceptJS.
