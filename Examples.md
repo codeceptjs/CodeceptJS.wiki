@@ -11,7 +11,7 @@ Tests repository demonstrate usage of
 * TestCafe plugin
 * Toggle headless mode with env variables
 * PageObjects
-* Cucumber Syntax
+* Cucumber syntax
 
 ## [Basic Examples](https://github.com/Codeception/CodeceptJS/tree/master/examples)
 
