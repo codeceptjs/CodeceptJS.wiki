@@ -3,7 +3,7 @@ This is the guide for maintainers:
 ## Release Process
 
 1. pull in the latest changes from master
-2. create branch `release-x.x.x` and switch to it
+2. create branch `release-x.x.x` and switch to it `git checkout -b release-x.x.x`
 3. update version in `package.json`
 4. go through commits in this release and write a changelog. 
   * Changelog should be written not for robots! 
