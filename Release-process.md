@@ -14,8 +14,8 @@ This is the guide for maintainers:
 6. commit all changes, push, and make PR
 7. check that all tests pass and merge your PR
 8. run `./runio.js release` to publish latest release. A website will be updated.
-  * to update version for patch release: `./runio release patch`
-  * to update version for minor release: `./runio release minor`
+  * to update version for patch release: `./runio.js release patch`
+  * to update version for minor release: `./runio.js release minor`
 9. Post announcements in Twitter & Slack
 
 ## Updating a website
