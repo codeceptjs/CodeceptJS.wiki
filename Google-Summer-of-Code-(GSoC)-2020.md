@@ -61,7 +61,7 @@ We need help with improving the CodeceptUI project, fixing existing issues.
 1. To get started, please read about CodeceptUI [here](https://codecept.io/ui/)
 2. To get your hands on the code, you can check out the Repo [here](https://github.com/codecept-js/ui), look at the list of open issues and start with fixing them. 
 
-Knowledge Prerequisite: Github, CodeceptJS, JS, NodeJS
+Knowledge Prerequisite: Github, CodeceptJS, JS, VueJS, Express.js, WebSockets, NodeJS
 
 Difficulty: Medium
 
