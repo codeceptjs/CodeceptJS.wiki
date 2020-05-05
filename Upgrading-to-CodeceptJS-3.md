@@ -49,11 +49,12 @@ Please update parts in your project where you rely on grab* methods to return an
 
 | Single Value | Multiple Values |
 | -- | -- |
-| ✋`grabTextFrom` (single) | 🙌 `grabTextFromAll` (multiple) |
-| ✋`grabValueFrom` (single) | 🙌 `grabValueFromAll` (multiple) |
-| ✋ `grabAttributeFrom` | 🙌`grabAttributeFromAll` (multiple) |
-| ✋ `grabHTMLFrom` | 🙌 `grabHTMLFromAll` (multiple) |
-| ✋ grabCssPropertyFrom | 🙌 grabCssPropertyFromAll |
+| ✋`grabTextFrom` | 🙌 `grabTextFromAll`  |
+| ✋`grabValueFrom` | 🙌 `grabValueFromAll`  |
+| ✋ `grabAttributeFrom` | 🙌`grabAttributeFromAll`  |
+| ✋ `grabHTMLFrom` | 🙌 `grabHTMLFromAll`  |
+| ✋ `grabCssPropertyFrom` | 🙌 `grabCssPropertyFromAll` |
+
 
 ### 3️⃣ Locator Detection Heuristic Change
 
