@@ -11,7 +11,7 @@ Scenario('title', (I, loginPage) => {})
 we use a new way of passing arguments into a test, via destruction:
 
 ```js
-Scenario('title', ({I, loginPage}) => {})
+Scenario('title', ({ I, loginPage }) => {})
 ```
 
 This works similarly to `inject()` command. This change was done to unify accessing [dependency injection container](https://codecept.io/pageobjects/#dependency-injection), and to provide better TypeScript support. 
