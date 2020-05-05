@@ -63,6 +63,8 @@ In 3.0 we added a new rule to auto-detect CSS locator. If a locator starts with 
 * Previous behavior: I.click('[user]') - will try to search for a link with `[user]` text, if no found - take `[user]` as CSS locator
 * Current behavior: I.click('[user]') - will check only for CSS locator `[user]`
 
-
-
 ### WebDriverIO helper removed
+
+WebDriverIO helper supported webdriverio v4 library, which is not maintained anymore. It should be easy to switch to WebDriver helper which supports webdriverio v6.
+
+ 
