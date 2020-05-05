@@ -36,3 +36,12 @@ await I.grabTextFromAll('.username'); => ['john', 'claudia', 'bill']
 ```
 
 Please update parts in your project where you rely on grab* methods to return array.
+
+### 3️⃣ Locator Detection Heuristic Change
+
+In 3.0 we added a new rule to auto-detect CSS locator. If a locator starts with `[` parser will use it as a CSS locator, without trying to match value by text.
+
+* Previous behavior: I.click('[user]') - will try to search for a link with `[user]` text, if no found - take `[user]` as CSS locator
+* Current behavior: I.click('[user]') - will check only for CSS locator `[user]`
+
+### WebDriverIO helper removed
