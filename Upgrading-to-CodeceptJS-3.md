@@ -18,9 +18,18 @@ This works similarly to `inject()` command. This change was done to unify access
 
 To upgrade your project, you don't need to change manually all your tests. 
 
+> If you use BDD-style project with Gherkin, no changes needed for this step. 
+
 💪 **Use [codecept3-upgrade tool](https://www.npmjs.com/package/codecept3-upgrade) to perform the migration**. Use it carefully, as it updates your current code.
 
-If you use BDD-style project with Gherkin, no changes needed for this step. 
+To upgrade your codebase, commit all your changes, and switch to a new branch.
+Run upgrade script (even without installing) for a directory where you have your tests:
+
+```
+npx codecept3-upgrade tests
+```
+Review the changes in Git Diff and try to execute tests using CodeceptJS 3.0
+
 
 ### 2️⃣ Grabbers signature change
 
@@ -35,7 +44,16 @@ await I.grabTextFrom('.username'); => 'john'
 await I.grabTextFromAll('.username'); => ['john', 'claudia', 'bill']
 ```
 
-Please update parts in your project where you rely on grab* methods to return array.
+Please update parts in your project where you rely on grab* methods to return an array.
+
+
+| Single Value | Multiple Values |
+| -- | -- |
+| ✋`grabTextFrom` (single) | 🙌 `grabTextFromAll` (multiple) |
+| ✋`grabValueFrom` (single) | 🙌 `grabValueFromAll` (multiple) |
+| ✋ `grabAttributeFrom` | 🙌`grabAttributeFromAll` (multiple) |
+| ✋ `grabHTMLFrom` | 🙌 `grabHTMLFromAll` (multiple) |
+| ✋ grabCssPropertyFrom | 🙌 grabCssPropertyFromAll |
 
 ### 3️⃣ Locator Detection Heuristic Change
 
@@ -43,5 +61,7 @@ In 3.0 we added a new rule to auto-detect CSS locator. If a locator starts with 
 
 * Previous behavior: I.click('[user]') - will try to search for a link with `[user]` text, if no found - take `[user]` as CSS locator
 * Current behavior: I.click('[user]') - will check only for CSS locator `[user]`
+
+
 
 ### WebDriverIO helper removed
