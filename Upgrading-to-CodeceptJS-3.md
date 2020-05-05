@@ -55,6 +55,7 @@ Please update parts in your project where you rely on grab* methods to return an
 | ✋ `grabHTMLFrom` | 🙌 `grabHTMLFromAll`  |
 | ✋ `grabCssPropertyFrom` | 🙌 `grabCssPropertyFromAll` |
 
+> Single-value `grab*From` will throw error when no data was matched, while `grab*FromAll` will return array.
 
 ### 3️⃣ Locator Detection Heuristic Change
 
