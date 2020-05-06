@@ -64,7 +64,7 @@ In 3.0 we added a new rule to auto-detect CSS locator. If a locator starts with 
 * Previous behavior: I.click('[user]') - will try to search for a link with `[user]` text, if no found - take `[user]` as CSS locator
 * Current behavior: I.click('[user]') - will check only for CSS locator `[user]`
 
-### 3️⃣ Improved Parallel Execution with Workers
+### 4️⃣ Improved Parallel Execution with Workers
 
 CodeceptJS has two parallel execution modes:
 
