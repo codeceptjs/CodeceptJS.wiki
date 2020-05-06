@@ -64,6 +64,45 @@ In 3.0 we added a new rule to auto-detect CSS locator. If a locator starts with 
 * Previous behavior: I.click('[user]') - will try to search for a link with `[user]` text, if no found - take `[user]` as CSS locator
 * Current behavior: I.click('[user]') - will check only for CSS locator `[user]`
 
+### 3️⃣ Improved Parallel Execution with Workers
+
+CodeceptJS has two parallel execution modes:
+
+* classical `run-multiple` which spawns independent CodeceptJS processes on system level.
+* threaded `run-workers` which uses NodeJS workers instead of subprocesses.
+
+Workers are faster, they can communicate with parent thread. Unfortunately, `run-workers` was not as efficient as `run-multiple` because there was no way of declaring sophisticated configs for parallel execution. For instance, running tests in 4 threads in 2 browsers could not be set.
+
+We updated workers API to make them as flexible as possible. You don't even need to put complex logic into config! You can create your own parallel runner and customize it to match your expectations:
+
+```js
+// don't initialize workers in constructor
+const workers = new Workers(null, workerConfig);
+// split tests by suites in 2 groups
+const testGroups = workers.createGroupsOfSuites(2);
+
+const browsers = ['firefox', 'chrome'];
+
+const configs = browsers.map(browser => {
+  return helpers: {
+    WebDriver: { browser }
+  }
+});
+
+for (const config of configs) {
+  for (group of groupOfTests) {
+    const worker = workers.spawn();
+    worker.addTests(group);
+    worker.addConfig(config);
+  }
+}
+
+workers.run();
+```
+[Learn more about how you can create a parallel runner in](https://github.com/Codeception/CodeceptJS/blob/codeceptjs-v3.0/docs/parallel.md#custom-parallel-execution).
+
+P.S. `run-multiple` will still work but it is considered deprecated and won't be supported. 
+
 ### WebDriverIO helper removed
 
 WebDriverIO helper supported webdriverio v4 library, which is not maintained anymore. It should be easy to switch to WebDriver helper which supports webdriverio v6.
