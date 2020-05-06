@@ -99,9 +99,9 @@ for (const config of configs) {
 
 workers.run();
 ```
-[Learn more about how you can create a parallel runner in](https://github.com/Codeception/CodeceptJS/blob/codeceptjs-v3.0/docs/parallel.md#custom-parallel-execution).
+[Learn more about how you can create a parallel runner](https://github.com/Codeception/CodeceptJS/blob/codeceptjs-v3.0/docs/parallel.md#custom-parallel-execution).
 
-P.S. `run-multiple` will still work but it is considered deprecated and won't be supported. 
+`run-multiple` will still work but it is considered deprecated and won't be supported.
 
 ### WebDriverIO helper removed
 
