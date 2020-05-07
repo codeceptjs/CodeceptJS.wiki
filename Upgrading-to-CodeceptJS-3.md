@@ -7,6 +7,8 @@ npm i codeceptjs@3.0.0-beta.1
 * [COMPLETE CHANGELOG](https://github.com/Codeception/CodeceptJS/blob/codeceptjs-v3.0/CHANGELOG.md#300-beta)
 * [Documentation](https://github.com/Codeception/CodeceptJS/tree/codeceptjs-v3.0/docs)
 
+After installing a new version, run `codecept3-upgrade` which is described below:
+
 ---
 
 CodeceptJS 3.0 is a new version of CodeceptJS with some breaking changes included. 
