@@ -1,3 +1,12 @@
+
+🚀 CodeceptJS 3 is in beta now. Install it:
+
+```
+npm i codeceptjs@3.0.0-beta.1
+```
+
+---
+
 CodeceptJS 3.0 is a new version of CodeceptJS with some breaking changes included. 
 You should update your project following this guide to ensure that everything works correctly. 
 
