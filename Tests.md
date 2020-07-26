@@ -1,3 +1,4 @@
+Created by [Testomat.io](https://testomat.io/)
 
 📝 [test/graphql/GraphQL_test.js](https://github.com/codeceptjs/CodeceptJS/tree/59ded499e787cdd32e7c4f7ad965c98a20b501ec/test/graphql/GraphQL_test.js) <!-- check-tests: Add test docs below id=b3e81bbe4f49f89853a5ac74595649c23faee434 -->
 * 📎 **GraphQL** <!-- check-tests: Add test docs below id=d1e8ea235c7de883e3c688b5950ad02610e50d8c -->
@@ -665,6 +666,8 @@
     * ✔️ `should set initial window size` <!-- check-tests: Add test docs below id=0c55f0addec248da545a42ec952cdfaa923757b7 -->
     * ✔️ `should set window size on new session` <!-- check-tests: Add test docs below id=31936a588baf9b9c9e7329e5f1eec0ad586d98a2 -->
     * ✔️ `should resize window to specific dimensions` <!-- check-tests: Add test docs below id=36797fe111216afde9aace722abf7716b50787fd -->
+     [~~should resize window to maximum screen dimensions~~](https://github.com/codeceptjs/CodeceptJS/tree/59ded499e787cdd32e7c4f7ad965c98a20b501ec/test/helper/WebDriver_test.js#L786) ⚠
+
     * [~~should resize window to maximum screen dimensions~~](https://github.com/codeceptjs/CodeceptJS/tree/59ded499e787cdd32e7c4f7ad965c98a20b501ec/test/helper/WebDriver_test.js#L786) ⚠️ *skipped*
   * 📎 **SmartWait** <!-- check-tests: Add test docs below id=42cb0ca7c09c6fdafccf89801e29d199757717f4 -->
     * ✔️ `should wait for element to appear` <!-- check-tests: Add test docs below id=daa57da692f785ef35e56505bef9f9e58e8bd6f4 -->
