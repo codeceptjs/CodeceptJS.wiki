@@ -5,7 +5,7 @@ This is the guide for maintainers:
 1. Pull the latest changes from master
 2. Create a branch `release-x.x.x` and switch to it `git checkout -b release-x.x.x`
 3. Update version in `package.json`
-4. Go through the commits in this release and write a changelog: 
+4. Go through the commits for the new release and add them to the CHANGELOG.md: 
   * Changelog should be written for humans (not for robots). 
   * Use simple wording explaining what the change is, how to use a new feature (maybe with a code example) and mention the related issue. 
   * When using `#123` a link for issue #123 will be automatically added. 
