@@ -1,5 +1,4 @@
-Wiki Pages contain community materials which are partly copied into the website.
-The most important pages are:
+Wiki Pages contain community content which is partly copied into the website.
 
 * :toolbox:  [Community Helpers & Plugins](https://github.com/codeceptjs/CodeceptJS/wiki/Community-Helpers-&-Plugins) - collection of community-driven plugins and helpers (synced with website).
 * :eyes:  [Examples](https://github.com/codeceptjs/CodeceptJS/wiki/Examples) - collection of CodeceptJS sample projects (synced with website).
