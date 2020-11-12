@@ -2,7 +2,7 @@ This is the guide for maintainers:
 
 ## Release Process
 
-1. Pull the latest changes from master
+1. Pull the latest changes from main branch for release stream e.g. 3.x
 2. Create a branch `release-x.x.x` and switch to it `git checkout -b release-x.x.x`
 3. Update version in `package.json`
 4. Go through the commits for the new release and add them to the CHANGELOG.md: 
