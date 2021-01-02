@@ -1,1 +1,1 @@
-codeceptjs-webhook-helper is a CodeceptJS helper to be able to test webhook calls during the tests.
+[codeceptjs-webhook-helper](https://www.npmjs.com/package/codeceptjs-webhook-helper) is a CodeceptJS helper to be able to test webhook calls during the tests.
