@@ -1,0 +1,1 @@
+codeceptjs-webhook-helper is a CodeceptJS helper to be able to test webhook calls during the tests.
