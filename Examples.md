@@ -38,10 +38,10 @@ This repository contains complete E2E framework for CodeceptJS with Cucumber and
 
 Complex testing solution by [Gen3](https://github.com/uc-cdis/gen3-qa) 
 
-Includes classical 
+Includes 
 
-* CodeceptJS tests
-* BDD 
+* classical CodeceptJS tests
+* BDD tests
 * Jenkins integration
 * Complex Before/BeforeSuite scripts and more
 
