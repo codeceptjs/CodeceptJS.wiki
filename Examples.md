@@ -127,8 +127,8 @@ This is a ready to use example that shows how to integrate CodeceptJS with Puppe
 ## [Example for Advanced REST API testing: TypeScript, Axios, CodeceptJS, Jest Expect, Docker, Allure, Mock-Server, Prettier + Eslint, pre-commit, Jest Unit Tests ](https://github.com/EgorBodnar/rest-axios-codeceptjs-allure-docker-test-example)
 One button example with built-in mocked backend. 
 
-If you already have an UI testing solution based on the CodeceptJS and you need to implement REST API testing you can just extend your existing framework. Use this implementation as an example.
-This is necessary if all integrations with TMS and CI/CD are already configured, and you do not want to reconnect and configure the plugins used for the new test runner. Use CodeceptJS!
+If you already have a UI testing solution based on the CodeceptJS and you need to implement advanced REST API testing you can just extend your existing framework. Use this implementation as an example.
+This is necessary if all integrations with TMS and CI/CD are already configured, and you do not want to reconnect and configure the plugins and libraries used for the new test runner. Use CodeceptJS!
 
 * Easy run
 * Detailed README
