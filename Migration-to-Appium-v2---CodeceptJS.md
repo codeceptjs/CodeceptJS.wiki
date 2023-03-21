@@ -19,8 +19,9 @@ With Appium 1.x, the server would accept commands by default on http://localhost
 ## ‼ Installing drivers during setup
 When you installed Appium 1.x, all available drivers would be installed at the same time as the main Appium server. This is no longer the case. Simply installing Appium 2.0 (e.g., by npm install -g appium@next), will install the Appium server only, but no drivers. To install drivers, you must instead use the new [Appium extension CLI](https://appium.github.io/appium/docs/en/2.0/cli/extensions/). For example, to install the latest versions of the XCUITest and UiAutomator2 drivers, after installing Appium you would run the following commands:
 
-`appium driver install uiautomator2     # installs the latest driver version`
-`appium driver install xcuitest@4.12.2  # installs a specific driver version`
+```
+appium driver install uiautomator2,xcuitest     # installs the latest driver version  
+```
 At this point, your drivers are installed and ready. There's a lot more you can do with this CLI so be sure to check out the docs on it. If you're running in a CI environment or want to install Appium along with some drivers all in one step, you can do so using some special flags during install, for example:
 
 `npm install --global appium --drivers=xcuitest,uiautomator2`
@@ -31,9 +32,12 @@ One significant difference between old and new protocols is in the format of cap
 
 These standard capabilities continue to be used as-is. All other capabilities must include a "vendor prefix" in their name. A vendor prefix is a string followed by a colon, such as appium:. Most of Appium's capabilities go beyond the standard W3C capabilities and must therefore include vendor prefixes (we recommend that you use appium: unless directed otherwise by documentation). For example:
 
+```
 `appium:app`
 `appium:noReset`
 `appium:deviceName`
+```
+
 This requirement may or may not be a breaking change for your test suites when targeting Appium 2.0. If you're using an updated Appium client (at least one maintained by the Appium team), the client will add the appium: prefix for you on all necessary capabilities automatically. New versions of [Appium Inspector](https://github.com/appium/appium-inspector) will also do this. Cloud-based Appium providers may also do this. So simply be aware that if you get any messages to the effect that your capabilities lack a vendor prefix, this is how you solve that problem.
 
 To make everyone's lives a bit easier with CodeceptJS, you don't need to update your capabilities to include "vendor prefix", CodeceptJS does it for you out of the box.
@@ -43,5 +47,37 @@ CodeceptJS should be installed with webdriverio support, as the moment of testin
 ```bash
 npm install codeceptjs webdriverio@8.6.3 --save
 ```
+
+## ‼ CodeceptJS configuration
+
+```
+...
+        appiumV2: true, // set this to true to try out appium 2.x
+        'app': `${process.cwd()}/build/Monefy_Pro_v1.15.0.apk`,
+        'platform': 'android',
+        'device': 'emulator',
+        'port': DEFAULT_PORT,
+        'path': '/wd/hub',
+        browser: '',
+        desiredCapabilities: {
+            'appPackage': data.packageName,
+            'deviceName': process.env.DEVICE || 'Emulator',
+            'platformName': process.env.PLATFORM || 'android',
+            'platformVersion': process.env.OS_VERSION || '11.0',
+            'automationName': process.env.ENGINE || 'UIAutomator2',
+            'avd': process.env.UDID || 'Pixel_XL_API_30',
+            'newCommandTimeout': 300000,
+            'androidDeviceReadyTimeout': 300000,
+            'androidInstallTimeout': 90000,
+            'appWaitDuration': 300000,
+            'autoGrantPermissions': true,
+            'gpsEnabled': true,
+            'isHeadless': false,
+            'noReset': false,
+            'noSign': true,
+        }
+...
+```
+
 
 Demo project to try with Appium v2: https://github.com/kobenguyent/thanh-nguyen/tree/main/task2
