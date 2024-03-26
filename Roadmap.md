@@ -6,4 +6,4 @@
 # 4.0
 
 * Disable promise chain globally or per test
-* Mograte to ESM
+* Migrate to ESM
