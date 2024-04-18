@@ -1,9 +1,9 @@
-✅ 3.6
+# ✅ 3.6
 
 * Healers
 * Refactored AI
 
-# 3.7 ?
+# _3.7_
 
 * State management (similar to fixtures in Playwright)
 
