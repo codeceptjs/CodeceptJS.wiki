@@ -25,6 +25,17 @@ config = {
   }
 
 }
+```
+
+Explicitly use all global functions in tests:
+
+```js
+import { debug, pause } from 'codeceptjs/debug';
+import { inject, share, actor } from 'codeceptjs/container';
+import { locate, secret, tryTo, retryTo, hopeThat, step, session, within } from 'codeceptjs/fns';
+import { eachElement as $, expectElement, expectElements } from 'codeceptjs/els';
+import { Given, When, Then } from 'codeceptjs/bdd';
+
 
 ```
 
