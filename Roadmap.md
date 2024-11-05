@@ -14,8 +14,25 @@ const { inject, share, actor } = require('codeceptjs/container');
 const { locate, secret, tryTo, retryTo, hopeThat, step, session, within } = require('codeceptjs/fns');
 const { eachElement: $, expectElement, expectElements } = require('codeceptjs/els');
 const { Given, When, Then } = require('codeceptjs/bdd');
-
 ```
+
+* Add `els` module to work on Playwright / webdriverio elements in a native way
+
+```js
+const { expectElement } = require('codeceptjs/els');
+
+// perform assertion
+expectElement('.item', el => el.isVisible());
+```
+
+* Add `hopeTo` plugin for soft-assertion
+
+```js
+hopeThat(() => I.see('asdsa'));
+hopeThat(() => I.dontSee('asdsad'))
+```
+
+* Remove `SoftExpectHelper`
 
 # 4.0
 
