@@ -33,6 +33,8 @@ hopeThat(() => I.dontSee('asdsad'))
 ```
 
 * Remove `SoftExpectHelper`
+* Add ai-auto-suggestions when in `pause()` mode
+* ❓ Add `editWithCopilot()` function which is a pause that can update the test file
 
 # 4.0
 
