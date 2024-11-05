@@ -3,6 +3,20 @@
 * Healers
 * Refactored AI
 
+# 3.7 
+
+* Prepare for ESM, to allow importing CJS modules
+* Add named exports for all globals:
+
+```js
+const { debug, pause } = require('codeceptjs/debug');
+const { inject, share, actor } = require('codeceptjs/container');
+const { locate, secret, tryTo, retryTo, hopeThat, step, session, within } = require('codeceptjs/fns');
+const { eachElement: $, expectElement, expectElements } = require('codeceptjs/els');
+const { Given, When, Then } = require('codeceptjs/bdd');
+
+```
+
 # 4.0
 
 * Disable promise chain globally or per test
