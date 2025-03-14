@@ -2,10 +2,10 @@ This is the guide for maintainers:
 
 ## Release Process
 
-1. Pull the latest changes from main branch for release stream e.g. 3.x
+1. Pull the latest changes from main branch for release stream e.g. **3.x**
 2. Create a release branch and switch to it by `npm run prepare-release`
 3. Verify version in `package.json`
-4. Go through the commits for the new release and add them to the CHANGELOG.md: 
+4. Go through the commits for the new release that technically printed on the console log at **step 2** and add them to the CHANGELOG.md: 
   * Changelog should be written for humans (not for robots). 
   * Use simple wording explaining what the change is, how to use a new feature (maybe with a code example) and mention the related issue. 
   * When using `#123` a link for issue #123 will be automatically added. 
