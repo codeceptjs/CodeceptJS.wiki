@@ -12,7 +12,7 @@ This is the guide for maintainers:
   * A contributor must be mentioned. We use GitHub names with `@` prefix. A link to user profile is automatically added.
 5. Run `./runok.js docs` to build documentation
 6. Commit all changes, push and create a PR
-7. Check that all tests pass and merge your PR
+7. Check that all tests pass and merge your PR, ref PR -> https://github.com/codeceptjs/CodeceptJS/pull/4853
 8. Run `./runok.js release` to publish latest release. The website will be updated.
   * To update version for patch release: `./runok.js release patch`
   * To update version for minor release: `./runok.js release minor`
